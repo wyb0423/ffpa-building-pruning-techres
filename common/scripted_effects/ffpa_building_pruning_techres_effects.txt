@@ -1,0 +1,70 @@
+# Optional extension for FFPA Low-Workforce Building Pruning.
+# Requires the base pruning mod and Tech & Res, and deliberately replaces only
+# the two stable no-op hooks exposed by the base state machine.
+REPLACE:ffpa_prune_private_optional_buildings = {
+	# Digital and industrial buildings
+	ffpa_prune_private_building_type = { BUILDING = building_office }
+	ffpa_prune_private_building_type = { BUILDING = building_software_industry }
+	ffpa_prune_private_building_type = { BUILDING = building_interactive_media_industry }
+	ffpa_prune_private_building_type = { BUILDING = building_datacenter_industry }
+	ffpa_prune_private_building_type = { BUILDING = building_ecommerce_logistics }
+	ffpa_prune_private_building_type = { BUILDING = building_alloys_plant }
+	ffpa_prune_private_building_type = { BUILDING = building_electronics_industry }
+	ffpa_prune_private_building_type = { BUILDING = building_battery_plant }
+	ffpa_prune_private_building_type = { BUILDING = building_processors_foundry }
+	ffpa_prune_private_building_type = { BUILDING = building_computer_assembly_plant }
+	ffpa_prune_private_building_type = { BUILDING = building_robotics_industry }
+	ffpa_prune_private_building_type = { BUILDING = building_aircraft_industry }
+	ffpa_prune_private_building_type = { BUILDING = building_pharmaceuticals_industry }
+	ffpa_prune_private_building_type = { BUILDING = building_consumer_electronics_industry }
+
+	# Resources, agriculture, and Tech & Res Morgenroete compatibility definitions
+	ffpa_prune_private_building_type = { BUILDING = building_water_plant }
+	ffpa_prune_private_building_type = { BUILDING = building_bauxite_mine }
+	ffpa_prune_private_building_type = { BUILDING = building_copper_mine }
+	ffpa_prune_private_building_type = { BUILDING = building_commonores_mine }
+	ffpa_prune_private_building_type = { BUILDING = building_advancedores_mine }
+	ffpa_prune_private_building_type = { BUILDING = building_natural_gas_rig }
+	ffpa_prune_private_building_type = { BUILDING = building_rare_earths_mine }
+	ffpa_prune_private_building_type = { BUILDING = building_hydroponic }
+	ffpa_prune_private_building_type = { BUILDING = building_uranium_mine }
+	ffpa_prune_private_building_type = { BUILDING = building_elgar_opera }
+	ffpa_prune_private_building_type = { BUILDING = building_manzoni_publishing_industry }
+	ffpa_prune_private_building_type = { BUILDING = building_instrument_workshops }
+	ffpa_prune_private_building_type = { BUILDING = building_mendelejew_hydrogenation_plants }
+	ffpa_prune_private_building_type = { BUILDING = building_mendelejew_synthetic_rubber_factory }
+}
+
+REPLACE:ffpa_prune_government_optional_buildings = {
+	# Digital and industrial buildings
+	ffpa_prune_government_building_type = { BUILDING = building_office }
+	ffpa_prune_government_building_type = { BUILDING = building_software_industry }
+	ffpa_prune_government_building_type = { BUILDING = building_interactive_media_industry }
+	ffpa_prune_government_building_type = { BUILDING = building_datacenter_industry }
+	ffpa_prune_government_building_type = { BUILDING = building_ecommerce_logistics }
+	ffpa_prune_government_building_type = { BUILDING = building_alloys_plant }
+	ffpa_prune_government_building_type = { BUILDING = building_electronics_industry }
+	ffpa_prune_government_building_type = { BUILDING = building_battery_plant }
+	ffpa_prune_government_building_type = { BUILDING = building_processors_foundry }
+	ffpa_prune_government_building_type = { BUILDING = building_computer_assembly_plant }
+	ffpa_prune_government_building_type = { BUILDING = building_robotics_industry }
+	ffpa_prune_government_building_type = { BUILDING = building_aircraft_industry }
+	ffpa_prune_government_building_type = { BUILDING = building_pharmaceuticals_industry }
+	ffpa_prune_government_building_type = { BUILDING = building_consumer_electronics_industry }
+
+	# Resources, agriculture, and Tech & Res Morgenroete compatibility definitions
+	ffpa_prune_government_building_type = { BUILDING = building_water_plant }
+	ffpa_prune_government_building_type = { BUILDING = building_bauxite_mine }
+	ffpa_prune_government_building_type = { BUILDING = building_copper_mine }
+	ffpa_prune_government_building_type = { BUILDING = building_commonores_mine }
+	ffpa_prune_government_building_type = { BUILDING = building_advancedores_mine }
+	ffpa_prune_government_building_type = { BUILDING = building_natural_gas_rig }
+	ffpa_prune_government_building_type = { BUILDING = building_rare_earths_mine }
+	ffpa_prune_government_building_type = { BUILDING = building_hydroponic }
+	ffpa_prune_government_building_type = { BUILDING = building_uranium_mine }
+	ffpa_prune_government_building_type = { BUILDING = building_elgar_opera }
+	ffpa_prune_government_building_type = { BUILDING = building_manzoni_publishing_industry }
+	ffpa_prune_government_building_type = { BUILDING = building_instrument_workshops }
+	ffpa_prune_government_building_type = { BUILDING = building_mendelejew_hydrogenation_plants }
+	ffpa_prune_government_building_type = { BUILDING = building_mendelejew_synthetic_rubber_factory }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "FFPA — Building Pruning: Tech & Res Compatibility",
+  "id": "com.wyb.ffpa-building-pruning-techres",
+  "version": "1.0.0",
+  "supported_game_version": "1.13.*",
+  "short_description": "Optional Tech & Res building coverage for FFPA Low-Workforce Building Pruning.",
+  "tags": [
+    "Gameplay",
+    "Economy",
+    "Utilities"
+  ],
+  "relationships": [
+    {
+      "rel_type": "dependency",
+      "id": "com.wyb.ffpa-building-pruning",
+      "display_name": "FFPA — Low-Workforce Building Pruning",
+      "resource_type": "mod",
+      "version": "1.*"
+    },
+    {
+      "rel_type": "dependency",
+      "id": "tech.res",
+      "display_name": "[1.13] Tech & Res",
+      "resource_type": "mod",
+      "version": "1.*"
+    }
+  ]
+}
