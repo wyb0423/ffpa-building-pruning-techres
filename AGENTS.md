@@ -5,7 +5,7 @@
 本 Mod 只拥有 `FFPA — Low-Workforce Building Pruning` 的 Tech & Res 建筑扩展：
 
 - Mod ID：`com.wyb.ffpa-building-pruning-techres`
-- Victoria 3：`1.13.*`
+- Victoria 3：`1.15.*`
 - 依赖：`com.wyb.ffpa-building-pruning` 1.*、`tech.res` 1.*
 
 ## 2. 唯一运行时文件和接口

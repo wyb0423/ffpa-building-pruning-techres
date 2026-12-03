@@ -5,7 +5,7 @@
 ## 依赖
 
 - `FFPA — Low-Workforce Building Pruning` 1.*
-- `[1.13] Tech & Res` 1.*
+- `[1.15] Tech & Res` 1.*
 
 推荐顺序：
 
