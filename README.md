@@ -15,13 +15,25 @@ Victoria 3 → Tech & Res → FFPA Building Pruning → 本兼容包
 
 ## 行为
 
-本兼容包只替换主包公开的两个 optional effect，为私有和公有扫描分别加入相同的 28 种 Tech & Res 建筑。
+私有和公有扫描分别加入下列 28 种建筑，两个扩展入口保持相同顺序。
 
-它不创建新的 JE、按钮、设置变量、on_action 或通知。立即扫描、半年扫描、资格判定和通知收尾全部由主包状态机负责，因此一次扫描最多发送一次对应通知。
+- 数字与工业 14：办公楼、软件、互动媒体、数据中心、电商物流、合金、电子、电池、处理器、电脑组装、机器人、飞机、制药、消费电子。
+- 资源与农业 8：水处理、铝土、铜、普通矿物、高级矿物、天然气、稀土、水培。
+- Tech & Res 内置的 Morgenroete 兼容建筑 6：铀矿、歌剧院、出版、乐器、炼油、合成橡胶。
+
+本包只替换主包的两个扩展入口。立即扫描、半年调度、资格判定和通知收尾全部由主包负责，每类扫描最多通知一次。
 
 ## 兼容性复查
 
-在测试档中选择一座只属于扩展清单的建筑，保留一座原版建筑作对照。
+联合检查使用主包的 `tests/check_pruning.py`。在本仓目录，将 `BASE` 指向主包、`GAME` 指向游戏数据目录、`TECHRES` 指向 Tech & Res、`LOAD` 指向当前 `content_load.json`。前两项适合独立测试，第三项检查实际启用组合。
+
+```sh
+python3 "$BASE/tests/check_pruning.py" --game-root "$GAME"
+python3 "$BASE/tests/check_pruning.py" --game-root "$GAME" --techres-root "$TECHRES" --extension-root .
+python3 "$BASE/tests/check_pruning.py" --game-root "$GAME" --load-order "$LOAD" --extension-root .
+```
+
+另在新局选择一座只属于扩展清单的建筑，保留一座原版建筑作对照。
 
 | 加载组合 | 应有结果 |
 |---|---|
